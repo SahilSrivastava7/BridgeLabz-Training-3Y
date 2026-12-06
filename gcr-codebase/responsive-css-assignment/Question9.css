@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+* {
+    box-sizing:border-box
+}
+body {
+    margin:0;
+    background:#f5f7fb;
+    color:#17212b;
+    font-family:'DM Sans',sans-serif
+}
+a {
+    color:inherit
+}
+nav {
+    height:58px;
+    padding:0 6vw;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#101c36;
+    color:#e8edff;
+    font-size:.86rem
+}
+nav a {
+    text-decoration:none
+}
+nav span {
+    font-size:.7rem;
+    letter-spacing:.16em;
+    color:#aab6d8
+}
+.page-hero {
+    padding:54px 7vw 44px;
+    background:linear-gradient(120deg,#172554,#4f46e5 65%,#7c3aed);
+    color:white
+}
+.page-hero h1 {
+    font:800 clamp(2rem,5vw,3.7rem) 'Manrope',sans-serif;
+    margin:10px 0
+}
+.page-hero>p:last-child {
+    color:#dce3ff;
+    font-size:1.05rem
+}
+.kicker {
+    font-size:.72rem;
+    letter-spacing:.18em;
+    font-weight:700;
+    color:#aebcff
+}
+main {
+    width:min(1120px,90%);
+    margin:42px auto 68px
+}
+footer {
+    text-align:center;
+    padding:25px;
+    background:#101c36;
+    color:#c5cee4;
+    font-size:.85rem
+}
+footer a {
+    color:white
+}
+.principles {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px
+}
+.principles article {
+    padding:28px;
+    border-radius:18px;
+    background:#fff;
+    border:1px solid #e5eaf2;
+    transition:background .3s,color .3s,transform .3s
+}
+.principles article:hover {
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+    color:white;
+    transform:translateY(-5px)
+}
+.principles article>span {
+    font-weight:800;
+    color:#6875ed
+}
+.principles article:hover>span,.principles article:hover p {
+    color:#e0e7ff
+}
+.principles h2 {
+    font:700 1.3rem Manrope
+}
+.principles p {
+    line-height:1.65;
+    color:#64748b
+}
+.principles code {
+    font-size:.82rem
+}
+.principles article:hover code {
+    background:#ffffff24;
+    color:white
+}
+@media(max-width:600px) {
+    .principles {
+        grid-template-columns:1fr
+    }
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Responsive Design Principles
+  </title>
+  <link href="Question9.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <nav>
+   <a href="index.html">
+    &larr; All questions
+   </a>
+   <span>
+    ASSIGNMENT 09
+   </span>
+  </nav>
+  <header class="page-hero">
+   <p class="kicker">
+    RESPONSIVE CSS / LECTURES 22&ndash;24
+   </p>
+   <h1>
+    Responsive Design Principles
+   </h1>
+   <p>
+    Three foundations of a flexible web experience
+   </p>
+  </header>
+  <main id="features">
+   <section class="principles">
+    <article>
+     <span>
+      01
+     </span>
+     <h2>
+      Fluid Layouts
+     </h2>
+     <p>
+      Use relative units so containers can grow or shrink with the viewport.
+     </p>
+     <code>
+      width: 90%; max-width: 1200px;
+     </code>
+    </article>
+    <article>
+     <span>
+      02
+     </span>
+     <h2>
+      Flexible Media
+     </h2>
+     <p>
+      Images and videos should never overflow their containing element.
+     </p>
+     <code>
+      img { max-width: 100%; height: auto; }
+     </code>
+    </article>
+    <article>
+     <span>
+      03
+     </span>
+     <h2>
+      Breakpoints
+     </h2>
+     <p>
+      Media queries adjust the layout when the available space changes.
+     </p>
+     <code>
+      @media (max-width: 600px) { ... }
+     </code>
+    </article>
+   </section>
+  </main>
+  <footer id="footer">
+   Built with HTML5 and CSS3 &middot;
+   <a href="index.html">
+    Back to assignment home
+   </a>
+  </footer>
+ </body>
+</html>

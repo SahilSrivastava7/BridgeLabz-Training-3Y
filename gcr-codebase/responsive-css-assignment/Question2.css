@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+* {
+    box-sizing:border-box
+}
+body {
+    margin:0;
+    background:#f5f7fb;
+    color:#17212b;
+    font-family:'DM Sans',sans-serif
+}
+a {
+    color:inherit
+}
+nav {
+    height:58px;
+    padding:0 6vw;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#101c36;
+    color:#e8edff;
+    font-size:.86rem
+}
+nav a {
+    text-decoration:none
+}
+nav span {
+    font-size:.7rem;
+    letter-spacing:.16em;
+    color:#aab6d8
+}
+.page-hero {
+    padding:54px 7vw 44px;
+    background:linear-gradient(120deg,#172554,#4f46e5 65%,#7c3aed);
+    color:white
+}
+.page-hero h1 {
+    font:800 clamp(2rem,5vw,3.7rem) 'Manrope',sans-serif;
+    margin:10px 0
+}
+.page-hero>p:last-child {
+    color:#dce3ff;
+    font-size:1.05rem
+}
+.kicker {
+    font-size:.72rem;
+    letter-spacing:.18em;
+    font-weight:700;
+    color:#aebcff
+}
+main {
+    width:min(1120px,90%);
+    margin:42px auto 68px
+}
+footer {
+    text-align:center;
+    padding:25px;
+    background:#101c36;
+    color:#c5cee4;
+    font-size:.85rem
+}
+footer a {
+    color:white
+}
+.site-head {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 7vw;
+    background:#fff
+}
+.brand {
+    text-decoration:none;
+    font:800 1.25rem Manrope
+}
+.brand span {
+    color:#5b6cff
+}
+.links {
+    display:flex;
+    gap:26px
+}
+.links a {
+    text-decoration:none;
+    color:#536078;
+    font-weight:600
+}
+.page-hero {
+    padding-top:42px
+}
+.features {
+    display:flex;
+    gap:22px
+}
+.features article {
+    flex:1;
+    background:#fff;
+    padding:30px;
+    border-radius:18px;
+    min-height:220px;
+    box-shadow:0 10px 30px #1725540c;
+    transition:transform .25s,box-shadow .25s
+}
+.features article:hover {
+    transform:scale(1.035);
+    box-shadow:0 18px 35px #1725541b
+}
+.features span {
+    color:#5b6cff;
+    font-weight:800
+}
+.features h2 {
+    font:700 1.35rem Manrope
+}
+.features p {
+    color:#64748b;
+    line-height:1.7
+}
+@media(max-width:750px) {
+    .features {
+        flex-direction:column
+    }
+    .site-head {
+        align-items:flex-start;
+        gap:16px;
+        flex-direction:column
+    }
+    .links {
+        gap:16px;
+        flex-wrap:wrap
+    }
+}

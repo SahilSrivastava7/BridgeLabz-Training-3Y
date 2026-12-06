@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+* {
+    box-sizing:border-box
+}
+body {
+    margin:0;
+    background:#f5f7fb;
+    color:#17212b;
+    font-family:'DM Sans',sans-serif
+}
+a {
+    color:inherit
+}
+nav {
+    height:58px;
+    padding:0 6vw;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#101c36;
+    color:#e8edff;
+    font-size:.86rem
+}
+nav a {
+    text-decoration:none
+}
+nav span {
+    font-size:.7rem;
+    letter-spacing:.16em;
+    color:#aab6d8
+}
+.page-hero {
+    padding:54px 7vw 44px;
+    background:linear-gradient(120deg,#172554,#4f46e5 65%,#7c3aed);
+    color:white
+}
+.page-hero h1 {
+    font:800 clamp(2rem,5vw,3.7rem) 'Manrope',sans-serif;
+    margin:10px 0
+}
+.page-hero>p:last-child {
+    color:#dce3ff;
+    font-size:1.05rem
+}
+.kicker {
+    font-size:.72rem;
+    letter-spacing:.18em;
+    font-weight:700;
+    color:#aebcff
+}
+main {
+    width:min(1120px,90%);
+    margin:42px auto 68px
+}
+footer {
+    text-align:center;
+    padding:25px;
+    background:#101c36;
+    color:#c5cee4;
+    font-size:.85rem
+}
+footer a {
+    color:white
+}
+.type-panel {
+    max-width:900px;
+    margin:0 auto;
+    text-align:center;
+    background:#fff;
+    padding:clamp(28px,6vw,76px);
+    border-radius:24px;
+    box-shadow:0 15px 45px #17255410
+}
+.type-panel h2 {
+    font-size:clamp(1.5rem,4vw,3rem);
+    line-height:1.15;
+    margin:18px 0 24px;
+    font-family:Manrope
+}
+.type-panel .lead {
+    font-size:clamp(1rem,2vw,1.5rem);
+    line-height:1.65;
+    color:#526078;
+    margin:0 auto;
+    max-width:740px
+}
+.type-panel .note {
+    color:#5b6cff;
+    font-weight:600;
+    margin-top:30px
+}
+@media(max-width:700px) {
+    .type-panel {
+        padding:28px 20px
+    }
+    .type-panel h2 {
+        line-height:1.25;
+        margin-bottom:18px
+    }
+    .type-panel .lead {
+        line-height:1.75
+    }
+    .type-panel .note {
+        margin-top:22px
+    }
+}

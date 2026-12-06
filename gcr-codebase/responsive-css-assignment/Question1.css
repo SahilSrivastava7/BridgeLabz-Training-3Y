@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+* {
+    box-sizing:border-box
+}
+body {
+    margin:0;
+    background:#f5f7fb;
+    color:#17212b;
+    font-family:'DM Sans',sans-serif
+}
+a {
+    color:inherit
+}
+nav {
+    height:58px;
+    padding:0 6vw;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#101c36;
+    color:#e8edff;
+    font-size:.86rem
+}
+nav a {
+    text-decoration:none
+}
+nav span {
+    font-size:.7rem;
+    letter-spacing:.16em;
+    color:#aab6d8
+}
+.page-hero {
+    padding:54px 7vw 44px;
+    background:linear-gradient(120deg,#172554,#4f46e5 65%,#7c3aed);
+    color:white
+}
+.page-hero h1 {
+    font:800 clamp(2rem,5vw,3.7rem) 'Manrope',sans-serif;
+    margin:10px 0
+}
+.page-hero>p:last-child {
+    color:#dce3ff;
+    font-size:1.05rem
+}
+.kicker {
+    font-size:.72rem;
+    letter-spacing:.18em;
+    font-weight:700;
+    color:#aebcff
+}
+main {
+    width:min(1120px,90%);
+    margin:42px auto 68px
+}
+footer {
+    text-align:center;
+    padding:25px;
+    background:#101c36;
+    color:#c5cee4;
+    font-size:.85rem
+}
+footer a {
+    color:white
+}
+.gallery {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:22px
+}
+figure {
+    margin:0;
+    background:white;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 10px 28px #17255412
+}
+.gallery img {
+    width:100%;
+    height:210px;
+    object-fit:cover;
+    display:block;
+    transition:filter .45s ease,transform .45s ease
+}
+.gallery figure:hover img {
+    filter:none;
+    transform:scale(1.035)
+}
+.gallery figcaption {
+    padding:14px 16px;
+    font-weight:700
+}
+.blur {
+    filter:blur(2px)
+}
+.gray {
+    filter:grayscale(100%)
+}
+.sepia {
+    filter:sepia(100%)
+}
+.bright {
+    filter:brightness(1.55)
+}
+.contrast {
+    filter:contrast(1.8)
+}
+.hue {
+    filter:hue-rotate(115deg)
+}
+@media(max-width:600px) {
+    .gallery {
+        grid-template-columns:1fr
+    }
+    .gallery img {
+        height:230px
+    }
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Responsive CSS Cheat Sheet
+  </title>
+  <link href="Question6.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <nav>
+   <a href="index.html">
+    &larr; All questions
+   </a>
+   <span>
+    ASSIGNMENT 09
+   </span>
+  </nav>
+  <header class="page-hero">
+   <p class="kicker">
+    RESPONSIVE CSS / LECTURES 22&ndash;24
+   </p>
+   <h1>
+    Responsive CSS Cheat Sheet
+   </h1>
+   <p>
+    A quick reference for essential responsive concepts
+   </p>
+  </header>
+  <main id="features">
+   <section class="cheats">
+    <article>
+     <h2>
+      Filters
+     </h2>
+     <p>
+      CSS filters change the appearance of images and elements.
+     </p>
+     <code>
+      filter: grayscale(100%);
+     </code>
+    </article>
+    <article>
+     <h2>
+      Media Queries
+     </h2>
+     <p>
+      Apply styles only when a device or viewport matches a condition.
+     </p>
+     <code>
+      @media (max-width: 700px) { ... }
+     </code>
+    </article>
+    <article>
+     <h2>
+      Responsive Design
+     </h2>
+     <p>
+      Layouts adapt to different screen sizes and user devices.
+     </p>
+     <code>
+      width: min(100%, 1100px);
+     </code>
+    </article>
+    <article>
+     <h2>
+      Typography
+     </h2>
+     <p>
+      Use flexible font sizes for comfortable reading at every width.
+     </p>
+     <code>
+      font-size: clamp(1rem, 2vw, 1.5rem);
+     </code>
+    </article>
+   </section>
+  </main>
+  <footer id="footer">
+   Built with HTML5 and CSS3 &middot;
+   <a href="index.html">
+    Back to assignment home
+   </a>
+  </footer>
+ </body>
+</html>
