@@ -1,0 +1,7 @@
+/* Pagination behavior and spacing are supplied by Bootstrap. */
+body { color: #263448; font-family: system-ui, sans-serif; }
+.journal-header { background: #f1f5f9; }
+.post-preview { height: 100%; padding: 1.6rem; background: #fff; border: 1px solid #e7edf4; border-radius: 14px; }
+.post-preview h2 { line-height: 1.2; }
+.post-preview a { color: #245ba7; }
+.page-link { padding: .65rem .95rem; }

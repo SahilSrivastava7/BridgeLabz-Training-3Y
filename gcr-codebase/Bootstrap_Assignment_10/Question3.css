@@ -1,0 +1,7 @@
+/* Bootstrap supplies the responsive product grid and card structure. */
+body { color: #263448; background: #fbfcfe; font-family: system-ui, sans-serif; }
+.catalog-header { background: #f1f5f9; }
+.product-card { overflow: hidden; border: 1px solid #e8edf3; border-radius: 14px; transition: transform .2s ease, box-shadow .2s ease; }
+.product-card:hover { transform: translateY(-6px); box-shadow: 0 1rem 2rem rgba(15, 23, 42, .12) !important; }
+.product-card .card-img-top { height: 190px; object-fit: cover; }
+.product-card .card-body { padding: 1.2rem; }

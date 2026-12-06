@@ -1,0 +1,15 @@
+/* Bootstrap's carousel and progress components provide the interactive behavior. */
+body { color: #23354b; font-family: system-ui, sans-serif; }
+.travel-header, .travel-footer { background: #142c49; }
+.brand-dot { color: #f4b860; }
+.destination-carousel { overflow: hidden; border-radius: 16px; box-shadow: 0 16px 40px rgba(15, 35, 60, .16); }
+.destination-carousel .carousel-item img { height: min(62vw, 560px); min-height: 330px; object-fit: cover; filter: brightness(.72); }
+.destination-carousel .carousel-caption { right: 10%; bottom: 12%; left: 10%; text-align: left; text-shadow: 0 2px 12px rgba(0,0,0,.35); }
+.destination-carousel .carousel-caption p { max-width: 550px; }
+.booking-panel { background: #f0f5fa; border: 1px solid #e1eaf3; }
+.booking-panel .progress { background: #dce6f0; border-radius: 20px; }
+@media (max-width: 575.98px) {
+    .destination-carousel .carousel-item img { min-height: 390px; }
+    .destination-carousel .carousel-caption { right: 8%; bottom: 9%; left: 8%; }
+    .destination-carousel .carousel-caption h2 { font-size: 2rem; }
+}

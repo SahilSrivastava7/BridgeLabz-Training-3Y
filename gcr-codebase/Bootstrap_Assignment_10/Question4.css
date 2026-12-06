@@ -1,0 +1,7 @@
+/* The menu uses Bootstrap's table, list-group and image utilities. */
+body { color: #28352e; font-family: Georgia, "Times New Roman", serif; }
+.menu-hero { background: linear-gradient(120deg, #263f32, #56775b); }
+.menu-hero .lead { color: #e3eddf; }
+.food-image { width: 100%; max-height: 390px; object-fit: cover; }
+.table { font-family: system-ui, sans-serif; }
+.list-group { font-family: system-ui, sans-serif; }

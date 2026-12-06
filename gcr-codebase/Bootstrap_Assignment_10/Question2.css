@@ -1,0 +1,6 @@
+/* The .container, spacing, typography and form-control styles come from Bootstrap. */
+body { color: #202b3c; font-family: system-ui, sans-serif; }
+.portfolio-header { background: #f8fafc; }
+.profile-image { width: 230px; height: 230px; object-fit: cover; border: 7px solid #fff; box-shadow: 0 8px 30px rgba(15, 23, 42, .12); }
+form .form-control { border-color: #d6deea; padding: .75rem .9rem; }
+form .form-control:focus { border-color: #6c91d4; box-shadow: 0 0 0 .2rem rgba(13, 110, 253, .12); }

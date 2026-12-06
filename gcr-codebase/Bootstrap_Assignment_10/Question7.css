@@ -1,0 +1,7 @@
+/* Task rows use Bootstrap's list-group and badge components. */
+body { background: #f5f7fb; color: #263448; font-family: system-ui, sans-serif; }
+.task-header { background: linear-gradient(120deg, #263c5b, #405d82); }
+.task-list { overflow: hidden; border: 0; border-radius: 14px; }
+.task-list .list-group-item { border-color: #e8edf3; transition: background-color .18s ease; }
+.task-list .list-group-item:hover { background: #f8fbff; }
+.task-list .badge { min-width: 76px; padding: .55rem .7rem; }

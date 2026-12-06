@@ -1,0 +1,6 @@
+/* Bootstrap alert and card components provide most of the dashboard styling. */
+body { background: #f3f6fa; color: #243247; font-family: system-ui, sans-serif; }
+.dashboard-top { background: linear-gradient(120deg, #243c63, #376b9d); }
+.card { border-radius: 18px; }
+.summary-well { border: 1px solid #e0e7ef; }
+.alert { border-radius: 10px; }
